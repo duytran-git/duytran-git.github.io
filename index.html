@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duy Tran — LLM &amp; agent engineering</title>
+  <meta name="description" content="Duy Tran: from construction to LLM and agent engineering, based in Helsinki.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Helsinki · LLM &amp; agent engineering</p>
+      <h1>Duy Tran</h1>
+      <p class="intro">
+        I spent my early career in <em>construction</em>, where I learnt how real projects
+        run: messy sites, tight programmes and the documentation that holds it all together.
+        I'm now moving into <em>LLM and agent engineering</em>, building practical tools that
+        turn that kind of everyday work into something software can help with.
+        Based in <em>Helsinki</em>.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <h2 id="projects-heading">Projects</h2>
+        <ul class="grid" id="project-grid"></ul>
+        <noscript><p>Please enable JavaScript to see the project list.</p></noscript>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <h2 id="contact-heading">Contact</h2>
+        <ul class="contact-list">
+          <li><span>GitHub</span><a href="https://github.com/duytran-git" rel="me">github.com/duytran-git</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/duytran-fi" rel="me">linkedin.com/in/duytran-fi</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Duy Tran</div>
+  </footer>
+
+  <script>
+    // Add new projects here. Each card shows: title, one-line summary, one headline metric, link.
+    const projects = [
+      {
+        title: "voice-site-diary",
+        summary: "Voice notes from site turned into a structured daily site diary.",
+        metric: "[metric]",
+        link: "https://duytran-git.github.io/voice-site-diary/"
+      }
+    ];
+
+    const grid = document.getElementById("project-grid");
+
+    projects.forEach(function (p) {
+      const li = document.createElement("li");
+      li.className = "card";
+
+      const h3 = document.createElement("h3");
+      const a = document.createElement("a");
+      a.href = p.link;
+      a.textContent = p.title;
+      h3.appendChild(a);
+
+      const summary = document.createElement("p");
+      summary.textContent = p.summary;
+
+      const metric = document.createElement("div");
+      metric.className = "metric";
+      const label = document.createElement("small");
+      label.textContent = "Headline";
+      metric.appendChild(label);
+      metric.appendChild(document.createTextNode(p.metric));
+
+      li.append(h3, summary, metric);
+      grid.appendChild(li);
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
