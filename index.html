@@ -1,92 +1,134 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Duy Tran — LLM &amp; agent engineering</title>
-  <meta name="description" content="Duy Tran: from construction to LLM and agent engineering, based in Helsinki.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duy Tran: About me</title>
+<meta name="description" content="Duy Tran: computing in construction, LLM and agent engineering, based in Espoo, Finland.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Afacad:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <p class="eyebrow">Helsinki · LLM &amp; agent engineering</p>
-      <h1>Duy Tran</h1>
-      <p class="intro">
-        I spent my early career in <em>construction</em>, where I learnt how real projects
-        run: messy sites, tight programmes and the documentation that holds it all together.
-        I'm now moving into <em>LLM and agent engineering</em>, building practical tools that
-        turn that kind of everyday work into something software can help with.
-        Based in <em>Helsinki</em>.
-      </p>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">Duy Tran</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about" aria-current="page">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-lime btn-sm" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<main id="about">
+
+  <!-- Hero: who you are -->
+  <section class="hero">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <p class="tag">Computing in Construction · Espoo, Finland</p>
+        <h1>Hi, I’m Duy Tran.</h1>
+        <p class="lead">I work in computing in construction and explore LLM and agent engineering through small research side projects. I like turning an open question into a working prototype, then measuring whether it actually helps.</p>
+        <div class="actions">
+          <a class="btn btn-lime" href="#projects">See my projects</a>
+          <a class="btn btn-ghost" href="#">Download CV [MISSING]</a>
+        </div>
+      </div>
+      <div class="portrait reveal">[MISSING: photo]</div>
     </div>
-  </header>
+  </section>
 
-  <main>
-    <section id="projects" aria-labelledby="projects-heading">
-      <div class="wrap">
-        <h2 id="projects-heading">Projects</h2>
-        <ul class="grid" id="project-grid"></ul>
-        <noscript><p>Please enable JavaScript to see the project list.</p></noscript>
+  <!-- What I work on -->
+  <section class="band light">
+    <div class="wrap">
+      <p class="kicker">What I work on</p>
+      <h2 class="reveal">Curious about where AI really adds value</h2>
+      <ul class="focus">
+        <li class="reveal"><h3>[MISSING]</h3><p>[MISSING]</p></li>
+        <li class="reveal"><h3>[MISSING]</h3><p>[MISSING]</p></li>
+        <li class="reveal"><h3>[MISSING]</h3><p>[MISSING]</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="band soft">
+    <div class="wrap">
+      <p class="kicker">Projects</p>
+      <h2 class="reveal">Side projects and experiments</h2>
+      <div class="projects">
+        <a class="card featured reveal" href="https://duytran-git.github.io/voice-site-diary/">
+          <span class="meta">Side project · R&amp;D · [MISSING: year]</span>
+          <h3>voice-site-diary</h3>
+          <p>Voice notes from site turned into a structured daily site diary.</p>
+          <p class="result">[MISSING]<small>[MISSING: headline result]</small></p>
+          <span class="more">See the project &rarr;</span>
+        </a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="contact" aria-labelledby="contact-heading">
-      <div class="wrap">
-        <h2 id="contact-heading">Contact</h2>
-        <ul class="contact-list">
-          <li><span>GitHub</span><a href="https://github.com/duytran-git" rel="me">github.com/duytran-git</a></li>
-          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/duytran-fi" rel="me">linkedin.com/in/duytran-fi</a></li>
-        </ul>
+  <!-- Background -->
+  <section id="background" class="band light">
+    <div class="wrap">
+      <p class="kicker">Background</p>
+      <h2 class="reveal">Experience and education</h2>
+      <ol class="timeline">
+        <li class="reveal"><span class="when">[MISSING]</span><div><h3>[MISSING]</h3><p>[MISSING]</p></div></li>
+        <li class="reveal"><span class="when">[MISSING]</span><div><h3>Construction</h3><p>[MISSING]</p></div></li>
+        <li class="reveal"><span class="when">[MISSING]</span><div><h3>[MISSING: degree, university]</h3><p>[MISSING]</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="band dark contact">
+    <div class="wrap">
+      <p class="kicker">Contact</p>
+      <h2 class="reveal">Let’s talk about [MISSING]</h2>
+      <div class="contact-links reveal">
+        <a class="btn btn-lime" href="https://github.com/duytran-git" rel="me">GitHub</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/duytran-fi" rel="me">LinkedIn</a>
       </div>
-    </section>
-  </main>
+      <p class="plain">Email: <a href="mailto:duytran.fi@gmail.com">duytran.fi@gmail.com</a></p>
+    </div>
+  </section>
 
-  <footer>
-    <div class="wrap">© <span id="year"></span> Duy Tran</div>
-  </footer>
+</main>
 
-  <script>
-    // Add new projects here. Each card shows: title, one-line summary, one headline metric, link.
-    const projects = [
-      {
-        title: "voice-site-diary",
-        summary: "Voice notes from site turned into a structured daily site diary.",
-        metric: "[metric]",
-        link: "https://duytran-git.github.io/voice-site-diary/"
-      }
-    ];
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="brand">Duy Tran</p>
+      <p>Computing in Construction · Espoo, Finland</p>
+    </div>
+    <div class="foot-links">
+      <a href="https://github.com/duytran-git">github.com/duytran-git</a>
+      <span>duytran.fi@gmail.com</span>
+    </div>
+  </div>
+</footer>
 
-    const grid = document.getElementById("project-grid");
-
-    projects.forEach(function (p) {
-      const li = document.createElement("li");
-      li.className = "card";
-
-      const h3 = document.createElement("h3");
-      const a = document.createElement("a");
-      a.href = p.link;
-      a.textContent = p.title;
-      h3.appendChild(a);
-
-      const summary = document.createElement("p");
-      summary.textContent = p.summary;
-
-      const metric = document.createElement("div");
-      metric.className = "metric";
-      const label = document.createElement("small");
-      label.textContent = "Headline";
-      metric.appendChild(label);
-      metric.appendChild(document.createTextNode(p.metric));
-
-      li.append(h3, summary, metric);
-      grid.appendChild(li);
-    });
-
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+<script>
+{
+  document.documentElement.classList.add('js');
+  const items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    items.forEach((el) => io.observe(el));
+  } else {
+    items.forEach((el) => el.classList.add('in'));
+  }
+}
+</script>
 </body>
 </html>
