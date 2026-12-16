@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<!-- Template for new project pages: copy to project-N.html and fill in every [bracket]. -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Project name]: AI side project</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Afacad:wght@400..700&display=swap">
+<link rel="stylesheet" href="project.css?v=1">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">Duy Tran</a>
+    <a class="back" href="index.html#projects">&larr; All projects</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#prototype">Prototype</a>
+      <a href="#how">How it works</a>
+      <a href="#findings">Findings</a>
+      <a href="#next">Next steps</a>
+    </nav>
+    <a class="btn btn-lime btn-sm" href="#">GitHub</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero: the research question -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text reveal">
+        <p class="tag">[Project name] · Side project · R&amp;D · [Month Year]</p>
+        <h1>Can [an AI approach] [do a specific task] as well as [the usual method]?</h1>
+        <p class="lead">[The question or observation that made you start: what you were curious about, and why existing tools fell short.]</p>
+        <div class="actions">
+          <a class="btn btn-lime" href="#prototype">See the prototype</a>
+          <a class="btn btn-ghost" href="#">View the code</a>
+        </div>
+      </div>
+      <aside class="hero-stat reveal">
+        <p class="big">[X]h</p>
+        <p>[spent each week on this task today, or another figure that shows why it matters]</p>
+        <p class="src">Source: [source]</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- The prototype -->
+  <section id="prototype" class="band light">
+    <div class="wrap">
+      <p class="kicker">The prototype</p>
+      <h2 class="reveal">[Project name] [does the task] in [seconds instead of minutes]</h2>
+      <div class="compare">
+        <figure class="reveal">
+          <div class="shot">[Screenshot: the baseline or manual method]</div>
+          <figcaption><b>Baseline</b> [e.g. 45 minutes, 6 manual steps]</figcaption>
+        </figure>
+        <figure class="reveal">
+          <!-- Replace the placeholder with the GIF; project.css makes it fill the box edge to edge:
+               <a href="images/project-N-prototype.gif"><img src="images/project-N-prototype.gif" alt="[What the recording shows]" width="960" height="540" loading="lazy"></a> -->
+          <div class="shot shot-hi">[Screenshot or GIF: your prototype]</div>
+          <figcaption><b>Prototype</b> [e.g. 30 seconds, one click]</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="band soft">
+    <div class="wrap">
+      <p class="kicker">How it works</p>
+      <h2 class="reveal">Three stages, from raw data to result</h2>
+      <ol class="steps">
+        <li class="reveal"><span class="n">Stage 1</span><h3>[Input]</h3><p>[e.g. documents, images, audio]</p></li>
+        <li class="reveal"><span class="n">Stage 2</span><h3>[Model / method]</h3><p>[e.g. fine-tuned model, RAG pipeline, agent]</p></li>
+        <li class="reveal"><span class="n">Stage 3</span><h3>[Output]</h3><p>[e.g. summary, classification, action]</p></li>
+      </ol>
+      <div class="explored reveal">
+        <h3>What I explored</h3>
+        <p>[The technical idea you tested, e.g. a new prompting strategy, a custom dataset or an evaluation method, and why it makes this more than a wrapper around a chatbot.]</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Findings -->
+  <section id="findings" class="band lime">
+    <div class="wrap">
+      <p class="kicker">Findings</p>
+      <h2 class="headline reveal">[92]% accuracy across [500] test cases</h2>
+      <div class="stats">
+        <div class="reveal"><p class="big">[3]</p><p>approaches compared against a baseline</p></div>
+        <div class="reveal"><p class="big">[70]%</p><p>less time per task than the baseline</p></div>
+        <div class="reveal"><p class="big">[6]</p><p>weeks of evenings and weekends</p></div>
+      </div>
+      <p class="note reveal"><b>What surprised me:</b> [one result you didn’t expect, including what didn’t work]</p>
+    </div>
+  </section>
+
+  <!-- Learnings and next steps -->
+  <section id="next" class="band dark">
+    <div class="wrap">
+      <p class="kicker">Learnings and next steps</p>
+      <h2 class="reveal">What this project taught me about [the core problem or technology]</h2>
+      <div class="cols">
+        <div class="reveal">
+          <h3>What I learnt</h3>
+          <ul>
+            <li>[Learning 1, e.g. data quality mattered more than model size]</li>
+            <li>[Learning 2, e.g. evaluation took longer than building]</li>
+            <li>[Learning 3, e.g. a simple baseline was hard to beat]</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h3>What’s next</h3>
+          <ul>
+            <li>[Next experiment 1, e.g. test on a larger dataset]</li>
+            <li>[Next experiment 2, e.g. try a smaller, faster model]</li>
+            <li>[Next experiment 3, e.g. write up results or open-source the code]</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="brand">[Project name]</p>
+      <p>A side project by Duy Tran, built for research and learning.</p>
+      <p><a class="foot-back" href="index.html#projects">&larr; Back to all projects</a></p>
+    </div>
+    <div class="foot-links">
+      <a href="#">[github.com/your-repo]</a>
+      <span>duytran.fi@gmail.com</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  document.documentElement.classList.add('js');
+  const items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    items.forEach((el) => io.observe(el));
+  } else {
+    items.forEach((el) => el.classList.add('in'));
+  }
+}
+</script>
+</body>
+</html>
