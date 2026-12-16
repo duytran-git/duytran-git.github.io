@@ -107,3 +107,8 @@ figcaption b{display:block;color:var(--ink)}
 .js .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 :focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+
+/* Images and GIFs fill their .shot box edge to edge */
+.shot:has(img){padding:0;overflow:hidden}
+.shot:has(img) a{display:block}
+.shot img{display:block;margin:0;border-radius:0}
