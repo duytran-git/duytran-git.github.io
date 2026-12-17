@@ -33,8 +33,8 @@
     <div class="wrap hero-grid">
       <div class="hero-text reveal">
         <p class="tag">voice-site-diary · Side project · LLM agent · December 2026</p>
-        <h1>Can an LLM agent write a site diary from speech without guessing?</h1>
-        <p class="lead">Site diaries are the main evidence in construction disputes, yet they are often written late and incomplete. Speech-to-report tools exist, but they fill gaps silently. I wanted an agent that asks back instead of guessing, and traces every line to what was said.</p>
+        <h1>Can an AI agent write a site diary from speech without guessing?</h1>
+        <p class="lead">Site diaries are the main evidence in construction disputes, yet they are often written late and incomplete. A transcript alone is not evidence: words like “a couple” still need a number. I wanted an agent that asks back instead of guessing, and traces each value to what was said.</p>
         <div class="actions">
           <a class="btn btn-lime" href="#prototype">See the prototype</a>
           <a class="btn btn-ghost" href="https://github.com/duytran-git/voice-site-diary">View the code</a>
@@ -42,8 +42,8 @@
       </div>
       <aside class="hero-stat reveal">
         <p class="big">0.0%</p>
-        <p>fabricated values: no diary value cites words the supervisor never said</p>
-        <p class="src">Source: 20 unseen test scenarios, simulated data</p>
+        <p>made-up values when the agent asks back. Every value comes from words the supervisor actually said.</p>
+        <p class="src">Source: 20 unseen test scenarios.</p>
       </aside>
     </div>
   </section>
@@ -60,7 +60,7 @@
         </figure>
         <figure class="reveal">
           <div class="shot shot-hi"><a href="prototype.gif"><img src="prototype.gif" alt="Screen recording of the voice-site-diary demo: a recording is transcribed, the agent asks follow-up questions, and the diary shows each value with its source quote and the values cleared by the evidence check" width="960" height="540" loading="lazy"></a></div>
-          <figcaption><b>Prototype</b> Real demo run (sped up 2×): the vague count is cleared, the agent asks back, and every diary line shows its source quote</figcaption>
+          <figcaption><b>Prototype</b> Real demo run: the vague count is cleared, the agent asks back, and every diary line shows its source quote</figcaption>
         </figure>
       </div>
     </div>
@@ -76,9 +76,10 @@
         <li class="reveal"><span class="n">Stage 2</span><h3>Extract and check</h3><p>The model fills a strict schema with a verbatim quote per value; plain code clears any value its quote does not prove</p></li>
         <li class="reveal"><span class="n">Stage 3</span><h3>Diary and questions</h3><p>A site diary where every line is traced to the speech, plus at most 3 follow-up questions in one round</p></li>
       </ol>
+      <p class="note reveal" style="margin: 0 0 20px"><b>Built with:</b> Whisper large-v3-turbo (speech to text) and gpt-oss-120b at temperature 0 (extraction), both through the free Groq API. Python. Two model calls and about 5.4k tokens per diary.</p>
       <div class="explored reveal">
         <h3>What I explored</h3>
-        <p>The language model reads; plain code makes the decisions. Rewriting the prompt alone chose the right follow-up questions in 2 of 5 scenarios. Moving the evidence check into code reached a median of 5 of 7. The evaluation is published, with a test set locked from the start.</p>
+        <p>The language model reads; plain code makes the decisions. On 5 development scenarios, rewriting the prompt alone asked the right follow-up questions in a median of 2 (3 runs each). Moving the evidence check into code raised that to 4 of the same 5. The evaluation is published, with a test set locked from the start.</p>
       </div>
     </div>
   </section>
@@ -87,13 +88,13 @@
   <section id="findings" class="band lime">
     <div class="wrap">
       <p class="kicker">Findings</p>
-      <h2 class="headline reveal">92.3% of required facts correct across 20 test scenarios</h2>
+      <h2 class="headline reveal">Up to 92.3% of required facts correct with follow-up questions, on 20 unseen test scenarios</h2>
       <div class="stats">
         <div class="reveal"><p class="big">85.9%</p><p>of required facts correct without follow-up questions</p></div>
         <div class="reveal"><p class="big">69%</p><p>of follow-up questions really needed, against 91% on development data</p></div>
-        <div class="reveal"><p class="big">1</p><p>week, with simulated data only</p></div>
+        <div class="reveal"><p class="big">1.3%</p><p>of values invented where the reference answer is empty, with or without questions</p></div>
       </div>
-      <p class="note reveal"><b>What surprised me:</b> question choice overfitted to the 10 development scenarios. And 92.3% is a ceiling: the evaluation assumes every answer is heard and understood perfectly.</p>
+      <p class="note reveal"><b>What surprised me:</b> question choice overfitted to the 10 development scenarios. And 92.3% is a ceiling: when the agent asks, the evaluation supplies the correct answer, so it assumes every answer is heard and understood perfectly. One run on 20 scenarios shows the system held its development level, not that it is better on new data.</p>
     </div>
   </section>
 
@@ -116,7 +117,7 @@
           <ul>
             <li>Fix how follow-up questions are chosen, the clear weak spot</li>
             <li>Evaluate with imperfect answers, to measure below the 92.3% ceiling</li>
-            <li>Keep the code and the evaluation open on GitHub</li>
+            <li>Cut the 1.3% invented values, mostly in the equipment and work-phase fields</li>
           </ul>
         </div>
       </div>
@@ -129,7 +130,7 @@
   <div class="wrap foot">
     <div>
       <p class="brand">voice-site-diary</p>
-      <p>A side project by Duy Tran, built for research and learning.</p>
+      <p>A side project by Duy, built for research and learning.</p>
       <p><a class="foot-back" href="../../index.html#projects">&larr; Back to all projects</a></p>
     </div>
     <div class="foot-links">
