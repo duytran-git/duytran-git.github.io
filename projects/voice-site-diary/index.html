@@ -32,7 +32,7 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-text reveal">
-        <p class="tag">voice-site-diary · Side project · LLM agent · December 2026</p>
+        <p class="tag">voice-site-diary</p>
         <h1>Can an AI agent write a site diary from speech without guessing?</h1>
         <p class="lead">Site diaries are the main evidence in construction disputes, yet they are often written late and incomplete. A transcript alone is not evidence: words like “a couple” still need a number. I wanted an agent that asks back instead of guessing, and traces each value to what was said.</p>
         <div class="actions">
@@ -79,7 +79,7 @@
       <p class="note reveal" style="margin: 0 0 20px"><b>Built with:</b> Whisper large-v3-turbo (speech to text) and gpt-oss-120b at temperature 0 (extraction), both through the free Groq API. Python. Two model calls and about 5.4k tokens per diary.</p>
       <div class="explored reveal">
         <h3>What I explored</h3>
-        <p>The language model reads; plain code makes the decisions. On 5 development scenarios, rewriting the prompt alone asked the right follow-up questions in a median of 2 (3 runs each). Moving the evidence check into code raised that to 4 of the same 5. The evaluation is published, with a test set locked from the start.</p>
+        <p style="max-width: none">The language model reads; plain code makes the decisions. On 5 development scenarios, rewriting the prompt alone asked the right follow-up questions in a median of 2 (3 runs each). Moving the evidence check into code raised that to 4 of the same 5. The evaluation is published, with a test set locked from the start.</p>
       </div>
     </div>
   </section>
